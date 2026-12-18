@@ -1,0 +1,7 @@
+# raw HTML snapshots scraped from hosterdaddy.com (cache only, not needed to build or serve)
+data/raw/
+__pycache__/
+*.pyc
+.DS_Store
+.claude/
+.vercel

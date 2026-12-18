@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 22.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 viewBox="0 0 512 350" style="enable-background:new 0 0 512 350;" xml:space="preserve">
+<style type="text/css">
+	.st0{opacity:0;fill:#EDA749;}
+	.st1{fill:#5289C8;stroke:#465B65;stroke-width:4;stroke-miterlimit:10;}
+	.st2{fill:#FDB73C;stroke:#465B65;stroke-width:4;stroke-miterlimit:10;}
+	.st3{fill:none;stroke:#465B65;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st4{fill:#EDEFF0;stroke:#465B65;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	.st5{fill:#F0494B;stroke:#465B65;stroke-width:4;stroke-miterlimit:10;}
+	.st6{fill:none;stroke:#465B65;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
+	
+		.st7{fill:none;stroke:#465B65;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;stroke-dasharray:0,6;}
+</style>
+<rect x="0" class="st0" width="512" height="350"/>
+<polygon class="st1" points="368.7,131.6 437.2,131.6 497.4,211.8 497.4,285.4 368.7,285.4 "/>
+<rect x="86.2" y="78.2" class="st2" width="282.4" height="207.2"/>
+<line class="st3" x1="86.1" y1="131.6" x2="368.7" y2="131.6"/>
+<circle class="st4" cx="171" cy="285.4" r="35"/>
+<circle class="st4" cx="432.9" cy="285.4" r="35"/>
+<path class="st4" d="M422.2,285.4c0,5.9,4.8,10.9,10.9,10.9c5.9,0,10.9-4.8,10.9-10.9c0-5.9-4.8-10.9-10.9-10.9
+	C427,274.5,422.2,279.3,422.2,285.4z"/>
+<path class="st4" d="M160.1,285.4c0,5.9,4.8,10.9,10.9,10.9c5.9,0,10.9-4.8,10.9-10.9c0-5.9-4.8-10.9-10.9-10.9
+	C165.1,274.5,160.1,279.3,160.1,285.4z"/>
+<line class="st3" x1="368.7" y1="198.5" x2="480.6" y2="198.5"/>
+<polygon class="st4" points="417.2,198.5 417.2,131.6 437.2,131.6 487.4,198.5 "/>
+<polygon class="st5" points="227.3,181.8 199.2,166.7 171,181.8 171,78.1 227.3,78.1 "/>
+<line class="st6" x1="314.3" y1="60.3" x2="7.4" y2="60.3"/>
+<line class="st6" x1="503" y1="325.5" x2="47.3" y2="325.5"/>
+<line class="st7" x1="222.2" y1="43.1" x2="68.1" y2="43.1"/>
+<line class="st6" x1="314.3" y1="43.1" x2="218.2" y2="43.1"/>
+<line class="st6" x1="314.3" y1="25.7" x2="159.9" y2="25.7"/>
+</svg>

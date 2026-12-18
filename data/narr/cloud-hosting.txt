@@ -1,0 +1,18 @@
+404
+Oops..... Page Not Found!
+It appears the page you were looking for doesn’t exist. Sorry about that.
+Or, visit
+HosterDaddy Homepage
+[IMG | https://cdn.hosterdaddy.com/img-assets/404/flying-man.png]
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/web-hosting.svg]
+Web Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/reseller-hosting.svg]
+Reseller Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/vps-hosting.svg]
+VPS Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/cloud-hosting.svg]
+Application Hosting
+Read More

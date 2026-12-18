@@ -1,0 +1,20 @@
+223.185.15.110
+#1
+This is Your IP
+(An Internet Protocol address is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication. An IP address serves two main functions: host or network interface identification and location addressing.)
+If a staff member asks you for your IP address in order to troubleshoot an issue, please provide them with this IP address.
+Or, visit
+HosterDaddy Homepage
+[IMG IP address Lookup | https://cdn.hosterdaddy.com/img-assets/404/ipaddress.png]
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/web-hosting.svg]
+Web Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/reseller-hosting.svg]
+Reseller Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/vps-hosting.svg]
+VPS Hosting
+Read More
+[IMG | https://cdn.hosterdaddy.com/img-assets/hosting/cloud-hosting.svg]
+Application Hosting
+Read More

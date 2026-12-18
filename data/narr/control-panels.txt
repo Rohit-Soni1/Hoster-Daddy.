@@ -1,0 +1,34 @@
+Here you can control your services
+#1
+Control Panels
+[IMG Virtualizor Control Panel | https://cdn.hosterdaddy.com/img-assets/cloud-hosting/hub/new-cloud-computing-hub.png]
+Virtualizor
+Things You can do!
+Login to Virtualizor to manage your KVM VPS. From Virtualizor you will be able to Re-Install, Re-Build, Restart and Shutdown, Access Through noVNC and much more.
+Login
+Features:
+Change hostname
+Reboot
+Reinstall operating system
+Change root password
+VNC Access
+SolusVM
+Things You can do!
+Login to SolusVM to manage your OpenVZ VPS. From SolusVM you will be able to Re-Install, Re-Build, Restart and Shutdown, Access Through noVNC and much more.
+Discontinued
+Features:
+Change hostname
+Reboot
+Reinstall operating system
+Change root password
+Direct serial console login
+Multicraft
+Things You can do!
+Login to Multicraft to manage your Minecraft Servers. From Multicraft you will be able to Configure, Re-Build, Restart and Shutdown, Add files to your server and much more.
+Disontinued
+Features:
+Set Server Name
+Restart Minecraft Server
+Kick Players
+Set Server to Day Time
+View Connected Players

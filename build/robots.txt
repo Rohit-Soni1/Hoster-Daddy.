@@ -1,0 +1,3 @@
+# Design preview of the HosterDaddy website redesign. Not the live site: keep it out of search engines.
+User-agent: *
+Disallow: /

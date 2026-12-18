@@ -1,0 +1,123 @@
+#1 Under Attack? You are at right place!
+We provide up to 480gbps/s DDOS Protection!
+Get Started
+[IMG DDOS Protected Hosting | https://cdn.hosterdaddy.com/img-assets/ddos-protection/ddos-hero.svg]
+What is DDOS?
+A distributed denial-of-service (DDoS) attack is an endeavour towards bringing a network resource(server) down so that users can't visit a particular site. DDoS attacks are carried out to target a host and interfere or pause (sometimes stop) its services. Generally, two or more persons, or bots send the DDoS attacks.
+On an average, more than 27 attacks are performed every hour in 2014. As the popularity of these attacks is growing day by day, many attackers are coming in and the cost to doing such attacks is quite low. It does not require any super hardwares or softwares so even low-level hackers are often caught in such attacks.
+How HosterDaddy Protects Sites?
+HosterDaddy provides a venture class DDoS protection services against of all known DDoS attacks and makes solid firewall between your site (or server) and whatever remains of the web. Mitigate insidious Layer 7 threats with our Application Firewall Service, providing access to Human Analysis (HBA) is the only technology capable of mitigating Layer 7 HTTP attacks with near 100% accuracy.
+All movement to your site (or server) should first pass through our branded DDoS protected proxy before it is sent on. This guarantees that just clean traffic achieves its proposed end of the line.
+[IMG ddos protection | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-protection-left-bg.png]
+Layer 1
+[IMG layer1 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-1.png]
+Application
+HTTP, FTP...
+Layer 2
+[IMG layer2 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-2.png]
+Presentation
+SSL, MIME...
+Layer 3
+[IMG layer3 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-3.png]
+Session
+RPC...
+Layer 4
+[IMG layer4 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-4.png]
+Transport
+TCP, UDP...
+Layer 5
+[IMG layer5 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-5.png]
+Network
+IP...
+Layer 6
+[IMG layer6 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-6.png]
+Physical Protocol
+Ethernet...
+Layer 7
+[IMG layer7 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos-lavel-7.png]
+Transmission Medium
+Fiber, Coax...
+Protection Against
+UDP Flood
+SYN Flood
+ICMP (Ping) Flood
+Ping of Death
+Spoofing
+Reflected Attack
+Peer-to-Peer Attacks
+Nuke
+Slowloris
+Smurf
+Degradation of Service Attacks
+Unintentional DDoS
+Application Level Attacks
+Multi-Vector Attacks
+Zero Day DDoS
+DDOS Protection
+Keep your dedicated infrastructures protected against DDoS attacks. HosterDaddy offers the most powerful anti-DDoS solution on the market. It provides your services with round-the-clock protection against all types of DDoS attack, without any limitations in terms of volume or duration.
+What is anti-DDoS protection?
+As the volume of data that exists on the internet grows exponentially, distributed denial-of-service (DDoS) attacks are becoming increasingly common.
+[IMG ddos protection1 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos1new.png]
+A DDoS attack aims to make a server, service or infrastructure unavailable. An attack can take on different forms. It may saturate the server’s bandwidth to make it unreachable, or it may overwhelm the machine’s system resources, stopping it from responding to legitimate traffic.
+[IMG ddos protection2 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos2new.png]
+During a DDoS attack, requests are sent in high numbers at the same time from multiple points on the internet. The intensity of this”crossfire “ renders the service unstable, and sometimes unavailable.
+HosterDaddy created the anti-DDoS solution precisely to fight against these distributed denial-of-service attacks. With all of our services, we include a migration solution based on a unique technology, which combines three technologies to:
+analyze data packets quickly in real-time
+divert your server’s incoming traffic
+separate non-legitimate requests from others and let legitimate traffic pass through
+[IMG ddos protection3 | https://cdn.hosterdaddy.com/images/ddos-protection/ddos3new.png]
+The progression of a DDoS attack
+The server is operational. It sends and receives packets normally.
+A DDoS attack starts in different ways — it may overload the bandwidth, or overwhelm the system resources.
+The network becomes overloaded, and the server is then unable to process legitimate packets among the mass of incoming data.
+Web Application Firewall
+[IMG waf | https://cdn.hosterdaddy.com/images/ddos-protection/waf.png]
+A WAF or Web Application Firewall helps protect web applications by filtering and monitoring HTTP traffic between a web application and the Internet. It typically protects web applications from attacks such as cross-site forgery, cross-site-scripting (XSS), file inclusion, and SQL injection, among others. A WAF is a protocol layer 7 defense (in the OSI model), and is not designed to defend against all types of attacks. This method of attack mitigation is usually part of a suite of tools which together create a holistic defense against a range of attack vectors.
+By deploying a WAF in front of a web application, a shield is placed between the web application and the Internet. While a proxy server protects a client machine’s identity by using an intermediary, a WAF is a type of reverse-proxy, protecting the server from exposure by having clients pass through the WAF before reaching the server.
+A WAF operates through a set of rules often called policies. These policies aim to protect against vulnerabilities in the application by filtering out malicious traffic. The value of a WAF comes in part from the speed and ease with which policy modification can be implemented, allowing for faster response to varying attack vectors; during a DDoS attack, rate limiting can be quickly implemented by modifying WAF policies.
+Our Customer Stories
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+HosterDaddy solved my issue within a minute. We had a big problem before and they had always solved the problem. If you are looking to buy a web hosting go with HosterDaddy they offer 24 hours support. Their slogan is true "Your hosting our responsibility" they always help us whenever we had a problem. Big thumbs up to HosterDaddy.
+Saransh Kankane
+Digital Search Engine
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+I have experience of buying Hosterdaddy's Reseller hosting plan for two years. I will call it as leading web hosting company of India due to following reason. 1: Affordable price 2: Extensive promotions and discounts 3: Maximum features offered 4: 24/7 available support team 5: Fast server speed their customer support team reply to every query and also call support is available. My page speed was higher than many other sites, server up time was very satisfactory.
+Naresh Agarwal
+zGlobal
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+I am very satisfied with my dedicated server. Hosterdaddy staff are very friendly and always respond me on live chat whenever I need technical help with my server and VPS. I am using their service from very long time and the up-time of my service is very good. I never face any down time from last 6 years. Keep it up.
+Soumik Roy
+Web AtoZ
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+Hosterdaddy company is a very good company, this web hosting services are very good and fast here, I use HosterDaddy hosting is very good, you can buy hosting from here with very affordable price, here customer support is very good, I will recommend everyone to buy from here.
+Sanjay Kumar
+By Website Zone
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+I want to share my personal experience about the hostersdaddy, most important thing is they don't waste time of their client. Give effective customer services and price are reasonable, Provides innovative ideas for updations. I am using Hostersdaddy since last 4 years. Right now I had 2 domain registered with them i.e dhankalyansociety.com kalyaninsurance.com . Customer service of hostersdaddy is very cooperative and give a good support if you need. Also they suggest you whatever you want to know and to do with hostersdaddy.
+Nitish K.
+DhanKalyan Society
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+I appreciate the efforts they put to provide in customer service, i am very satisfy with the quality of service i received from them.
+Ayush Choudhary
+The Viral Hub
+Read More
+[IMG Avatar Male | https://cdn.hosterdaddy.com/img-assets/reviews/avatar-male.jpg]
+The best ever hosting service that i have ever experienced. they have one of the best staff,instant replies from staff, instant solutions of problem, overall i am having a good experience with hosterdaddy.
+Rajat Panwar
+Creator Aadmi
+Read More
+Highest Rated Web Hosting Company
+4.4 / 5
+3.3 / 5
+3.4 / 5
+9.2 / 10
+4.3 / 5
+4.1 / 5
+Forum
+Blog
+Knowledge Base
